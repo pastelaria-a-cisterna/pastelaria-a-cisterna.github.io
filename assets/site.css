@@ -1,0 +1,62 @@
+/* Pastelaria "A Cisterna" — estilos partilhados por todas as páginas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c120c);--ink:light-dark(#2a1810,#f6ece4);--soft:light-dark(#6b5245,#c9b3a6);--cin:#5a2e17;--cin2:light-dark(#f7efe9,#2a1b12);--lemon:#f3d53c;--line:light-dark(#eadcd2,#3d2a1f);--warn:light-dark(#fff6d6,#3a2f0e);--warnink:light-dark(#6a4b00,#f3d97a)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.top{background:var(--cin);color:#fbeee4;padding:14px max(5vw,16px) 0}
+.bar{max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.shop{font:600 15px/1.2 "Fraunces",Georgia,serif;letter-spacing:.01em;text-decoration:none}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs button{font:700 14px/1 "Nunito Sans",sans-serif;min-width:44px;min-height:44px;padding:0 10px;border-radius:22px;border:1.5px solid rgba(251,238,228,.45);background:transparent;color:#fbeee4;cursor:pointer}
+.langs button:hover{border-color:#fbeee4}
+.langs button[aria-pressed=true]{background:var(--lemon);border-color:var(--lemon);color:#2a1810}
+.langs button:focus-visible,a:focus-visible{outline:3px solid var(--lemon);outline-offset:2px}
+main{max-width:960px;margin:0 auto;padding:28px max(5vw,16px) 40px}
+h1{font:700 clamp(36px,9vw,56px)/1.05 "Fraunces",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font:700 clamp(22px,4vw,28px)/1.2 "Fraunces",Georgia,serif;margin:0 0 14px}
+h3{font:700 19px/1.25 "Fraunces",Georgia,serif;margin:0 0 6px}
+.lead{margin:0 0 28px;color:var(--soft);max-width:60ch}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:24px 16px 32px;border-top:1px solid var(--line);max-width:960px;margin:0 auto}
+ul{list-style:none;margin:0;padding:0}
+
+/* Página inicial */
+.hero{max-width:960px;margin:0 auto;padding:36px 0 44px}
+.hero h1{color:#fff7ef}
+.hero p{color:#ecd6c7;font-size:19px;max-width:46ch;margin:0}
+.sec{padding:8px 0 36px}
+.cakes{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{display:block;text-decoration:none;border-radius:16px;overflow:hidden;background:var(--cin2);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.card div{padding:14px 16px 16px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.more{font-weight:700;color:var(--ink);margin-top:8px;display:inline-block}
+.info{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.box{background:var(--cin2);border-radius:16px;padding:18px 20px}
+.box p{margin:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--cin);color:#fbeee4;text-decoration:none;font-weight:700;margin-top:12px}
+.btn:hover{filter:brightness(1.15)}
+.ph{background:var(--warn);color:var(--warnink);border-radius:6px;padding:0 4px}
+
+/* Página de bolo */
+.pic{max-width:760px;margin:6px auto 0;padding-bottom:18px}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:1500/960;object-fit:cover;border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.cake{max-width:760px}
+.back{display:inline-block;font-size:15px;color:var(--soft);margin-bottom:16px}
+.cols{display:grid;gap:28px}
+@media(min-width:680px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.cake h2{font-size:20px;margin-bottom:12px}
+.ing li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border-bottom:0}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.al li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 14px;border-radius:12px;background:var(--cin2);margin-bottom:10px}
+.al li.maybe{background:var(--warn)}
+.tag{font-weight:700;font-size:13px;line-height:1;padding:6px 9px;border-radius:12px;background:var(--cin);color:#fbeee4;white-space:nowrap;align-self:start;margin-top:2px}
+.maybe .tag{background:var(--lemon);color:#2a1810}
+.al b{display:block}
+.al span.n{font-size:15px;color:var(--soft)}
+.maybe span.n{color:var(--warnink)}
+.note{font-size:15px;color:var(--soft);margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line)}

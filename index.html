@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastelaria “A Cisterna”</title>
+<meta name="description" content="Pastelaria “A Cisterna”: bolos caseiros feitos todos os dias.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="shop" href="./">Pastelaria “A Cisterna”</a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+  <div class="hero">
+    <h1>Pastelaria “A Cisterna”</h1>
+    <p data-t="tagline"></p>
+  </div>
+</header>
+
+<main>
+  <section class="sec">
+    <h2 data-t="hAbout"></h2>
+    <p class="lead" data-t="about"></p>
+  </section>
+
+  <section class="sec" id="bolos">
+    <h2 data-t="hCakes"></h2>
+    <div class="cakes">
+      <!-- ===== LISTA DE BOLOS: para um bolo novo, copie um bloco <a class="card"> ===== -->
+      <a class="card" href="bolos/bolo-aconchego/" data-keep-lang>
+        <img src="bolos/bolo-aconchego/foto.jpg" alt="Bolo Aconchego" loading="lazy" width="1500" height="960">
+        <div><h3>Bolo Aconchego</h3><p data-t="c_aconchego"></p><span class="more" data-t="more"></span></div>
+      </a>
+      <!-- ===== fim da lista ===== -->
+    </div>
+  </section>
+
+  <section class="sec" id="visitar">
+    <h2 data-t="hVisit"></h2>
+    <div class="info">
+      <div class="box">
+        <h3 data-t="hWhere"></h3>
+        <p><span class="ph">[Morada]</span><br><span class="ph">[Código postal e localidade]</span></p>
+        <a class="btn" href="https://maps.google.com/?q=Pastelaria+A+Cisterna" target="_blank" rel="noopener" data-t="map"></a>
+      </div>
+      <div class="box">
+        <h3 data-t="hHours"></h3>
+        <ul class="hours">
+          <li><span data-t="d1"></span><span class="ph">[00h–00h]</span></li>
+          <li><span data-t="d2"></span><span class="ph">[00h–00h]</span></li>
+          <li><span data-t="d3"></span><span class="ph">[00h–00h]</span></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3 data-t="hContact"></h3>
+        <p><span data-t="phone"></span> <span class="ph">[telefone]</span></p>
+        <p>Instagram: <span class="ph">[@conta]</span></p>
+        <p>Email: <span class="ph">[email]</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© Pastelaria “A Cisterna”</footer>
+
+<script>
+window.T={
+  pt:{tagline:"Bolos caseiros, feitos com carinho todos os dias.",
+      hAbout:"Quem somos",about:"Somos uma pastelaria de bairro onde tudo é feito por nós, com ingredientes simples e receitas de sempre. Venha provar e sinta-se em casa.",
+      hCakes:"Os nossos bolos",more:"Ver ingredientes e alergénios →",
+      c_aconchego:"Canela, raspa de limão e farinha de aveia, com leite sem lactose.",
+      hVisit:"Venha visitar-nos",hWhere:"Onde estamos",map:"Abrir no mapa",hHours:"Horário",
+      d1:"Segunda a sexta",d2:"Sábado",d3:"Domingo",hContact:"Contactos",phone:"Telefone:"},
+  en:{tagline:"Homemade cakes, baked with love every day.",
+      hAbout:"About us",about:"We are a neighbourhood pastry shop where everything is made by us, with simple ingredients and time-honoured recipes. Come and taste, and feel at home.",
+      hCakes:"Our cakes",more:"See ingredients and allergens →",
+      c_aconchego:"Cinnamon, lemon zest and oat flour, with lactose-free milk.",
+      hVisit:"Come and visit us",hWhere:"Where to find us",map:"Open in maps",hHours:"Opening hours",
+      d1:"Monday to Friday",d2:"Saturday",d3:"Sunday",hContact:"Contact",phone:"Phone:"},
+  es:{tagline:"Pasteles caseros, hechos con cariño cada día.",
+      hAbout:"Quiénes somos",about:"Somos una pastelería de barrio donde todo lo hacemos nosotros, con ingredientes sencillos y recetas de siempre. Venga a probar y siéntase como en casa.",
+      hCakes:"Nuestros pasteles",more:"Ver ingredientes y alérgenos →",
+      c_aconchego:"Canela, ralladura de limón y harina de avena, con leche sin lactosa.",
+      hVisit:"Venga a visitarnos",hWhere:"Dónde estamos",map:"Abrir en el mapa",hHours:"Horario",
+      d1:"Lunes a viernes",d2:"Sábado",d3:"Domingo",hContact:"Contacto",phone:"Teléfono:"},
+  fr:{tagline:"Des gâteaux maison, préparés avec amour chaque jour.",
+      hAbout:"Qui sommes-nous",about:"Nous sommes une pâtisserie de quartier où tout est fait par nous, avec des ingrédients simples et des recettes de toujours. Venez goûter et sentez-vous chez vous.",
+      hCakes:"Nos gâteaux",more:"Voir ingrédients et allergènes →",
+      c_aconchego:"Cannelle, zeste de citron et farine d’avoine, avec du lait sans lactose.",
+      hVisit:"Venez nous rendre visite",hWhere:"Où nous trouver",map:"Ouvrir dans la carte",hHours:"Horaires",
+      d1:"Du lundi au vendredi",d2:"Samedi",d3:"Dimanche",hContact:"Contact",phone:"Téléphone :"}
+};
+</script>
+<script src="assets/lang.js"></script>
+</body>
+</html>

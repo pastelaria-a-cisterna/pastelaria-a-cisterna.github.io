@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo Aconchego · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo Aconchego: ingredientes e alergénios.">
+<link rel="icon" href="../../assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="shop" href="../../" data-keep-lang>Pastelaria “A Cisterna”</a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+  <figure class="pic"><img src="foto.jpg" alt="Bolo Aconchego" width="1500" height="960"></figure>
+</header>
+
+<main class="cake">
+  <h1>Bolo Aconchego</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Um bolo caseiro e reconfortante, perfumado com canela e raspa de limão, feito com farinha de aveia e leite sem lactose.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:["Açúcar amarelo","Leite sem lactose","Ovos","Canela","Raspa de limão","Farinha de aveia"],
+      yes:"Contém",maybe:"Pode conter",
+      al:[["yes","Ovos",""],["yes","Leite","Sem lactose, mas é leite de vaca: não é adequado a quem tem alergia ao leite."],["maybe","Glúten","A aveia pode conter vestígios de glúten."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A comforting homemade cake, scented with cinnamon and lemon zest, made with oat flour and lactose-free milk.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:["Brown sugar","Lactose-free milk","Eggs","Cinnamon","Lemon zest","Oat flour"],
+      yes:"Contains",maybe:"May contain",
+      al:[["yes","Eggs",""],["yes","Milk","Lactose-free, but it is still cow’s milk: not suitable for people with a milk allergy."],["maybe","Gluten","Oats may contain traces of gluten."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Un bizcocho casero y reconfortante, perfumado con canela y ralladura de limón, hecho con harina de avena y leche sin lactosa.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:["Azúcar moreno","Leche sin lactosa","Huevos","Canela","Ralladura de limón","Harina de avena"],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[["yes","Huevo",""],["yes","Leche","Sin lactosa, pero sigue siendo leche de vaca: no apta para personas con alergia a la leche."],["maybe","Gluten","La avena puede contener trazas de gluten."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Un gâteau maison réconfortant, parfumé à la cannelle et au zeste de citron, préparé avec de la farine d’avoine et du lait sans lactose.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:["Sucre roux","Lait sans lactose","Œufs","Cannelle","Zeste de citron","Farine d’avoine"],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[["yes","Œufs",""],["yes","Lait","Sans lactose, mais c’est toujours du lait de vache : ne convient pas aux personnes allergiques au lait."],["maybe","Gluten","L’avoine peut contenir des traces de gluten."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+var dots=["#b07a3a","#f1e6d8","#f0b429","#7c3f1c","#f3d53c","#d9b77e"];
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x,i){return '<li><span class="dot" style="background:'+(dots[i]||"#b07a3a")+'"></span>'+esc(x)+'</li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
