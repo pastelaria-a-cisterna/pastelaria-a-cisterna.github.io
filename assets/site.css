@@ -21,7 +21,14 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:24px 16px 32px
 ul{list-style:none;margin:0;padding:0}
 
 /* Página inicial */
-.hero{max-width:960px;margin:0 auto;padding:36px 0 44px}
+.hero{max-width:960px;margin:0 auto;padding:28px 0 36px;display:grid;gap:24px;align-items:center}
+@media(min-width:720px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.hero-img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.hero .where{margin-top:14px;font-size:16px;color:var(--lemon);font-weight:700}
+.about{display:grid;gap:20px;align-items:center}
+@media(min-width:720px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.about img{display:block;width:100%;height:auto;aspect-ratio:10/9;object-fit:cover;border-radius:16px}
+.about .lead{margin-bottom:0}
 .hero h1{color:#fff7ef}
 .hero p{color:#ecd6c7;font-size:19px;max-width:46ch;margin:0}
 .sec{padding:8px 0 36px}
