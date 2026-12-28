@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo de Amêndoa com Pele · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo de Amêndoa com Pele: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+  <figure class="pic"><img src="foto.jpg" alt="Bolo de Amêndoa com Pele" width="1500" height="960"></figure>
+</header>
+
+<main class="cake">
+  <h1>Bolo de Amêndoa com Pele</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Bolo de amêndoa moída com pele, perfumado com canela e raspa de limão, coberto com doce de ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Amêndoa moída com pele", ""],
+        ["Ovos", ""],
+        ["Açúcar amarelo", ""],
+        ["Canela", ""],
+        ["Raspa de limão", ""],
+        ["Cobertura de doce de ovos", ""]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["maybe", "Glúten e leite", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"Ground skin-on almond cake, scented with cinnamon and lemon zest, topped with sweet egg cream.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Ground skin-on almonds", ""],
+        ["Eggs", ""],
+        ["Brown sugar", ""],
+        ["Cinnamon", ""],
+        ["Lemon zest", ""],
+        ["Sweet egg cream topping", ""]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond)", ""],
+        ["maybe", "Gluten and milk", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Bizcocho de almendra molida con piel, perfumado con canela y ralladura de limón, cubierto con dulce de huevo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Almendra molida con piel", ""],
+        ["Huevos", ""],
+        ["Azúcar moreno", ""],
+        ["Canela", ""],
+        ["Ralladura de limón", ""],
+        ["Cobertura de dulce de huevo", ""]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["maybe", "Gluten y leche", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Gâteau aux amandes moulues avec leur peau, parfumé à la cannelle et au zeste de citron, nappé de crème aux œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Amandes moulues avec leur peau", ""],
+        ["Œufs", ""],
+        ["Sucre roux", ""],
+        ["Cannelle", ""],
+        ["Zeste de citron", ""],
+        ["Nappage de crème aux œufs", ""]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande)", ""],
+        ["maybe", "Gluten et lait", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
