@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pão de Rala · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Pão de Rala: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Pão de Rala</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Doce conventual alentejano de amêndoa, com chila e fios de ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Açúcar", ""],
+        ["Fios de ovos", "ovo pasteurizado (80%), açúcar, água, conservante (E202), estabilizador (E415), corante (E160b ii), regulador de acidez (E330)"],
+        ["Água", ""],
+        ["Farinha de trigo", ""],
+        ["Gema de ovo pasteurizada", ""],
+        ["Chila", "fio de abóbora-chila (46%), açúcar, xarope de glucose-frutose, regulador de acidez (E330), espessante (E440), conservante (E202, E211), aroma de limão"],
+        ["Farinha de amêndoa sem pele", ""],
+        ["Ovo líquido pasteurizado", ""],
+        ["Margarina", "gordura de palma, óleo de girassol, água, sal, emulsionante (E471, E322 [girassol]), aromas, regulador de acidez (E330), conservante (E202), antioxidante (E304i, E306), corante (E160a i)"],
+        ["Açúcar em pó", "açúcar, gordura de palma parcial e totalmente hidrogenada, antiaglomerante (E551)"],
+        ["Aroma de baunilha", "substâncias aromatizantes, dextrose de trigo, carbonato de magnésio"],
+        ["Aroma de amêndoa amarga", "triacetina (E1518), substâncias aromatizantes"]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["yes", "Glúten (trigo)", ""],
+        ["maybe", "Sésamo, amendoim, tremoço, soja, sulfitos e leite", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A convent sweet from the Alentejo made with almonds, chila squash and sweet egg threads.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Sugar", ""],
+        ["Egg threads", "pasteurised egg (80%), sugar, water, preservative (E202), stabiliser (E415), colouring (E160b ii), acidity regulator (E330)"],
+        ["Water", ""],
+        ["Wheat flour", ""],
+        ["Pasteurised egg yolk", ""],
+        ["Chila squash", "chila squash strands (46%), sugar, glucose-fructose syrup, acidity regulator (E330), thickener (E440), preservative (E202, E211), lemon flavouring"],
+        ["Blanched almond flour", ""],
+        ["Pasteurised liquid egg", ""],
+        ["Margarine", "palm fat, sunflower oil, water, salt, emulsifier (E471, E322 [sunflower]), flavourings, acidity regulator (E330), preservative (E202), antioxidant (E304i, E306), colouring (E160a i)"],
+        ["Icing sugar", "sugar, partially and fully hydrogenated palm fat, anti-caking agent (E551)"],
+        ["Vanilla flavouring", "flavouring substances, wheat dextrose, magnesium carbonate"],
+        ["Bitter almond flavouring", "triacetin (E1518), flavouring substances"]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond)", ""],
+        ["yes", "Gluten (wheat)", ""],
+        ["maybe", "Sesame, peanuts, lupin, soya, sulphites and milk", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Dulce conventual del Alentejo de almendra, con cidra y huevo hilado.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Azúcar", ""],
+        ["Huevo hilado", "huevo pasteurizado (80%), azúcar, agua, conservante (E202), estabilizador (E415), colorante (E160b ii), regulador de acidez (E330)"],
+        ["Agua", ""],
+        ["Harina de trigo", ""],
+        ["Yema de huevo pasteurizada", ""],
+        ["Cidra", "hebras de calabaza cidra (46%), azúcar, jarabe de glucosa-fructosa, regulador de acidez (E330), espesante (E440), conservante (E202, E211), aroma de limón"],
+        ["Harina de almendra sin piel", ""],
+        ["Huevo líquido pasteurizado", ""],
+        ["Margarina", "grasa de palma, aceite de girasol, agua, sal, emulgente (E471, E322 [girasol]), aromas, regulador de acidez (E330), conservante (E202), antioxidante (E304i, E306), colorante (E160a i)"],
+        ["Azúcar glas", "azúcar, grasa de palma parcial y totalmente hidrogenada, antiaglomerante (E551)"],
+        ["Aroma de vainilla", "sustancias aromatizantes, dextrosa de trigo, carbonato de magnesio"],
+        ["Aroma de almendra amarga", "triacetina (E1518), sustancias aromatizantes"]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["yes", "Gluten (trigo)", ""],
+        ["maybe", "Sésamo, cacahuete, altramuces, soja, sulfitos y leche", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Une douceur de couvent de l’Alentejo aux amandes, à la courge chila et aux fils d’œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Sucre", ""],
+        ["Fils d’œufs", "œuf pasteurisé (80 %), sucre, eau, conservateur (E202), stabilisant (E415), colorant (E160b ii), correcteur d’acidité (E330)"],
+        ["Eau", ""],
+        ["Farine de blé", ""],
+        ["Jaune d’œuf pasteurisé", ""],
+        ["Courge chila", "filaments de courge chila (46 %), sucre, sirop de glucose-fructose, correcteur d’acidité (E330), épaississant (E440), conservateur (E202, E211), arôme de citron"],
+        ["Farine d’amande émondée", ""],
+        ["Œuf liquide pasteurisé", ""],
+        ["Margarine", "graisse de palme, huile de tournesol, eau, sel, émulsifiant (E471, E322 [tournesol]), arômes, correcteur d’acidité (E330), conservateur (E202), antioxydant (E304i, E306), colorant (E160a i)"],
+        ["Sucre glace", "sucre, graisse de palme partiellement et totalement hydrogénée, antiagglomérant (E551)"],
+        ["Arôme de vanille", "substances aromatisantes, dextrose de blé, carbonate de magnésium"],
+        ["Arôme d’amande amère", "triacétine (E1518), substances aromatisantes"]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande)", ""],
+        ["yes", "Gluten (blé)", ""],
+        ["maybe", "Sésame, arachides, lupin, soja, sulfites et lait", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
