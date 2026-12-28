@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queque de Cenoura e Chocolate · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Queque de Cenoura e Chocolate: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+  <figure class="pic"><img src="foto.jpg" alt="Queque de Cenoura e Chocolate" width="1500" height="960"></figure>
+</header>
+
+<main class="cake">
+  <h1>Queque de Cenoura e Chocolate</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="alert" role="note"><b data-t="warnT"></b><p data-t="warn"></p></div>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Queque de cenoura com creme de cacau.",
+      warnT:"Informação incompleta",warn:"Não temos a lista completa de ingredientes nem de alergénios deste produto. Se tem alguma alergia ou intolerância, não o coma sem confirmação.",
+      hIng:"Ingredientes conhecidos",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Preparado de bolo de cenoura", "açúcar, farinha de trigo, soro de leite em pó, óleo de girassol, cenoura desidratada (2,9%), glúten de trigo, levedante químico (E450, E550), amido modificado, sal, emulsionantes (E471, E475), espessantes (E412, E415), canela, corantes (E160a, E172), aroma"],
+        ["Açúcar", ""],
+        ["Ovos pasteurizados", "conservante (E202)"],
+        ["Cenoura (10%)", ""],
+        ["Óleo de girassol", ""],
+        ["Creme de cacau (3%)", "açúcar, óleo de girassol, cacau magro em pó, amido modificado, gordura de palma, pasta de avelã, emulsionante (lecitina de soja), aromas"],
+        ["Farinha de trigo", ""],
+        ["Amido de milho", ""],
+        ["Levedantes (E450i, E500ii)", ""],
+        ["Preparado para bolos", "farinha de trigo, gordura de palma encapsulada (gordura de palma, xarope de glucose, proteínas de leite), soro de leite em pó, amido modificado, amidos de trigo e arroz, levedante químico (E450, E500), glúten de trigo, emulsionantes (E471, E475) e outros que não conseguimos ler na etiqueta"]],
+      yes:"Contém",maybe:"Pode conter",unk:"Por confirmar",
+      al:[
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Leite", ""],
+        ["yes", "Ovos", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Frutos de casca rija (avelã)", ""],
+        ["maybe", "Tremoço e amendoim", "Pode conter vestígios."],
+        ["unk", "Outros alergénios", "Não conseguimos ler a etiqueta toda."]],
+      note:"Tem dúvidas? Fale connosco."},
+  en:{lead:"Carrot muffin with cocoa cream.",
+      warnT:"Incomplete information",warn:"We do not have the full list of ingredients or allergens for this product. If you have an allergy or intolerance, do not eat it without confirmation.",
+      hIng:"Known ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Carrot cake mix", "sugar, wheat flour, whey powder (milk), sunflower oil, dried carrot (2.9%), wheat gluten, raising agent (E450, E550), modified starch, salt, emulsifiers (E471, E475), thickeners (E412, E415), cinnamon, colourings (E160a, E172), flavouring"],
+        ["Sugar", ""],
+        ["Pasteurised eggs", "preservative (E202)"],
+        ["Carrot (10%)", ""],
+        ["Sunflower oil", ""],
+        ["Cocoa cream (3%)", "sugar, sunflower oil, low-fat cocoa powder, modified starch, palm fat, hazelnut paste, emulsifier (soya lecithin), flavourings"],
+        ["Wheat flour", ""],
+        ["Corn starch", ""],
+        ["Raising agents (E450i, E500ii)", ""],
+        ["Cake mix", "wheat flour, encapsulated palm fat (palm fat, glucose syrup, milk proteins), whey powder (milk), modified starch, wheat and rice starches, raising agent (E450, E500), wheat gluten, emulsifiers (E471, E475) and others we cannot read on the label"]],
+      yes:"Contains",maybe:"May contain",unk:"Not confirmed",
+      al:[
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Milk", ""],
+        ["yes", "Eggs", ""],
+        ["yes", "Soya", ""],
+        ["yes", "Nuts (hazelnut)", ""],
+        ["maybe", "Lupin and peanuts", "May contain traces."],
+        ["unk", "Other allergens", "We cannot read the whole label."]],
+      note:"Any questions? Please ask our staff."},
+  es:{lead:"Magdalena de zanahoria con crema de cacao.",
+      warnT:"Información incompleta",warn:"No tenemos la lista completa de ingredientes ni de alérgenos de este producto. Si tiene alguna alergia o intolerancia, no lo coma sin confirmación.",
+      hIng:"Ingredientes conocidos",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Preparado de bizcocho de zanahoria", "azúcar, harina de trigo, suero de leche en polvo, aceite de girasol, zanahoria deshidratada (2,9%), gluten de trigo, gasificante (E450, E550), almidón modificado, sal, emulgentes (E471, E475), espesantes (E412, E415), canela, colorantes (E160a, E172), aroma"],
+        ["Azúcar", ""],
+        ["Huevos pasteurizados", "conservante (E202)"],
+        ["Zanahoria (10%)", ""],
+        ["Aceite de girasol", ""],
+        ["Crema de cacao (3%)", "azúcar, aceite de girasol, cacao desgrasado en polvo, almidón modificado, grasa de palma, pasta de avellana, emulgente (lecitina de soja), aromas"],
+        ["Harina de trigo", ""],
+        ["Almidón de maíz", ""],
+        ["Gasificantes (E450i, E500ii)", ""],
+        ["Preparado para bizcochos", "harina de trigo, grasa de palma encapsulada (grasa de palma, jarabe de glucosa, proteínas de leche), suero de leche en polvo, almidón modificado, almidones de trigo y arroz, gasificante (E450, E500), gluten de trigo, emulgentes (E471, E475) y otros que no podemos leer en la etiqueta"]],
+      yes:"Contiene",maybe:"Puede contener",unk:"Sin confirmar",
+      al:[
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Leche", ""],
+        ["yes", "Huevo", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Frutos de cáscara (avellana)", ""],
+        ["maybe", "Altramuces y cacahuete", "Puede contener trazas."],
+        ["unk", "Otros alérgenos", "No podemos leer toda la etiqueta."]],
+      note:"¿Tiene dudas? Consúltenos."},
+  fr:{lead:"Muffin à la carotte et à la crème de cacao.",
+      warnT:"Informations incomplètes",warn:"Nous n’avons pas la liste complète des ingrédients ni des allergènes de ce produit. Si vous avez une allergie ou une intolérance, n’en mangez pas sans confirmation.",
+      hIng:"Ingrédients connus",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Préparation pour gâteau à la carotte", "sucre, farine de blé, lactosérum en poudre (lait), huile de tournesol, carotte déshydratée (2,9 %), gluten de blé, poudre à lever (E450, E550), amidon modifié, sel, émulsifiants (E471, E475), épaississants (E412, E415), cannelle, colorants (E160a, E172), arôme"],
+        ["Sucre", ""],
+        ["Œufs pasteurisés", "conservateur (E202)"],
+        ["Carotte (10 %)", ""],
+        ["Huile de tournesol", ""],
+        ["Crème de cacao (3 %)", "sucre, huile de tournesol, cacao maigre en poudre, amidon modifié, graisse de palme, pâte de noisette, émulsifiant (lécithine de soja), arômes"],
+        ["Farine de blé", ""],
+        ["Amidon de maïs", ""],
+        ["Poudres à lever (E450i, E500ii)", ""],
+        ["Préparation pour gâteaux", "farine de blé, graisse de palme encapsulée (graisse de palme, sirop de glucose, protéines de lait), lactosérum en poudre (lait), amidon modifié, amidons de blé et de riz, poudre à lever (E450, E500), gluten de blé, émulsifiants (E471, E475) et d’autres que nous ne pouvons pas lire sur l’étiquette"]],
+      yes:"Contient",maybe:"Peut contenir",unk:"Non confirmé",
+      al:[
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Lait", ""],
+        ["yes", "Œufs", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Fruits à coque (noisette)", ""],
+        ["maybe", "Lupin et arachides", "Peut contenir des traces."],
+        ["unk", "Autres allergènes", "Nous ne pouvons pas lire toute l’étiquette."]],
+      note:"Des questions ? Demandez-nous."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="yes"?"":"maybe")+'"><span class="tag">'+esc(t[a[0]])+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

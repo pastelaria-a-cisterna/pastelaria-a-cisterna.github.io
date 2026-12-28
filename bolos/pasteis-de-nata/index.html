@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastéis de Nata · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Pastéis de Nata: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+  <figure class="pic"><img src="foto.jpg" alt="Pastéis de Nata" width="1500" height="960"></figure>
+</header>
+
+<main class="cake">
+  <h1>Pastéis de Nata</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="alert" role="note"><b data-t="warnT"></b><p data-t="warn"></p></div>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"O clássico pastel português de massa folhada com creme.",
+      warnT:"Informação incompleta",warn:"Não temos a lista completa de ingredientes nem de alergénios deste produto. Se tem alguma alergia ou intolerância, não o coma sem confirmação.",
+      hIng:"Ingredientes conhecidos",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Ainda não temos a lista de ingredientes", ""]],
+      yes:"Contém",maybe:"Pode conter",unk:"Por confirmar",
+      al:[
+        ["unk", "Glúten, ovos, leite, soja e outros alergénios", "Um pastel de nata leva habitualmente trigo, ovos e leite. Não temos a lista destes."]],
+      note:"Tem dúvidas? Fale connosco."},
+  en:{lead:"The classic Portuguese custard tart in puff pastry.",
+      warnT:"Incomplete information",warn:"We do not have the full list of ingredients or allergens for this product. If you have an allergy or intolerance, do not eat it without confirmation.",
+      hIng:"Known ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["We do not have the ingredients list yet", ""]],
+      yes:"Contains",maybe:"May contain",unk:"Not confirmed",
+      al:[
+        ["unk", "Gluten, eggs, milk, soya and other allergens", "Custard tarts usually contain wheat, eggs and milk. We do not have the list for these."]],
+      note:"Any questions? Please ask our staff."},
+  es:{lead:"El clásico pastel portugués de hojaldre con crema.",
+      warnT:"Información incompleta",warn:"No tenemos la lista completa de ingredientes ni de alérgenos de este producto. Si tiene alguna alergia o intolerancia, no lo coma sin confirmación.",
+      hIng:"Ingredientes conocidos",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Aún no tenemos la lista de ingredientes", ""]],
+      yes:"Contiene",maybe:"Puede contener",unk:"Sin confirmar",
+      al:[
+        ["unk", "Gluten, huevo, leche, soja y otros alérgenos", "Un pastel de nata suele llevar trigo, huevo y leche. No tenemos la lista de estos."]],
+      note:"¿Tiene dudas? Consúltenos."},
+  fr:{lead:"La classique tartelette portugaise à la crème, en pâte feuilletée.",
+      warnT:"Informations incomplètes",warn:"Nous n’avons pas la liste complète des ingrédients ni des allergènes de ce produit. Si vous avez une allergie ou une intolérance, n’en mangez pas sans confirmation.",
+      hIng:"Ingrédients connus",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Nous n’avons pas encore la liste des ingrédients", ""]],
+      yes:"Contient",maybe:"Peut contenir",unk:"Non confirmé",
+      al:[
+        ["unk", "Gluten, œufs, lait, soja et autres allergènes", "Un pastel de nata contient généralement du blé, des œufs et du lait. Nous n’avons pas la liste de ceux-ci."]],
+      note:"Des questions ? Demandez-nous."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="yes"?"":"maybe")+'"><span class="tag">'+esc(t[a[0]])+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
