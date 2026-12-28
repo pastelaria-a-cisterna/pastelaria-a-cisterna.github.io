@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pé de Salsa · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Pé de Salsa: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Pé de Salsa</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="alert" role="note"><b data-t="warnT"></b><p data-t="warn"></p></div>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Bolo de amêndoa com chila e doce de ovos.",
+      warnT:"Informação incompleta",warn:"Não temos a lista completa de ingredientes nem de alergénios deste bolo. Se tem alguma alergia ou intolerância, não o coma sem confirmação.",
+      hIng:"Ingredientes conhecidos",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Amêndoa", ""],
+        ["Chila", ""],
+        ["Doce de ovos", ""],
+        ["Açúcar", ""],
+        ["Ovos", ""]],
+      yes:"Contém",maybe:"Por confirmar",
+      al:[
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["maybe", "Glúten, leite e outros alergénios", "Não sabemos se estão presentes."]],
+      note:"Tem dúvidas? Fale connosco."},
+  en:{lead:"Almond cake with chila squash and sweet egg cream.",
+      warnT:"Incomplete information",warn:"We do not have the full list of ingredients or allergens for this cake. If you have an allergy or intolerance, do not eat it without confirmation.",
+      hIng:"Known ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Almond", ""],
+        ["Chila squash", ""],
+        ["Sweet egg cream", ""],
+        ["Sugar", ""],
+        ["Eggs", ""]],
+      yes:"Contains",maybe:"Not confirmed",
+      al:[
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond)", ""],
+        ["maybe", "Gluten, milk and other allergens", "We do not know whether they are present."]],
+      note:"Any questions? Please ask our staff."},
+  es:{lead:"Pastel de almendra con cidra y dulce de huevo.",
+      warnT:"Información incompleta",warn:"No tenemos la lista completa de ingredientes ni de alérgenos de este pastel. Si tiene alguna alergia o intolerancia, no lo coma sin confirmación.",
+      hIng:"Ingredientes conocidos",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Almendra", ""],
+        ["Cidra", ""],
+        ["Dulce de huevo", ""],
+        ["Azúcar", ""],
+        ["Huevos", ""]],
+      yes:"Contiene",maybe:"Sin confirmar",
+      al:[
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["maybe", "Gluten, leche y otros alérgenos", "No sabemos si están presentes."]],
+      note:"¿Tiene dudas? Consúltenos."},
+  fr:{lead:"Gâteau aux amandes, à la courge chila et à la crème sucrée aux œufs.",
+      warnT:"Informations incomplètes",warn:"Nous n’avons pas la liste complète des ingrédients ni des allergènes de ce gâteau. Si vous avez une allergie ou une intolérance, n’en mangez pas sans confirmation.",
+      hIng:"Ingrédients connus",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Amande", ""],
+        ["Courge chila", ""],
+        ["Crème sucrée aux œufs", ""],
+        ["Sucre", ""],
+        ["Œufs", ""]],
+      yes:"Contient",maybe:"Non confirmé",
+      al:[
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande)", ""],
+        ["maybe", "Gluten, lait et autres allergènes", "Nous ne savons pas s’ils sont présents."]],
+      note:"Des questions ? Demandez-nous."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

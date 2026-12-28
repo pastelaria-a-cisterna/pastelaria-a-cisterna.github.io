@@ -81,3 +81,8 @@ ul{list-style:none;margin:0;padding:0}
 .ing li{align-items:flex-start}
 .ing .dot{background:#b07a3a;margin-top:7px}
 .ing span.n{display:block;font-size:14px;line-height:1.45;color:var(--soft)}
+
+/* aviso de informação incompleta, no topo da página de um bolo */
+.alert{background:var(--warn);color:var(--warnink);border:2px solid var(--lemon);border-radius:14px;padding:16px 18px;margin:0 0 28px}
+.alert b{display:block;font-size:19px;line-height:1.3;margin-bottom:6px}
+.alert p{margin:0}
