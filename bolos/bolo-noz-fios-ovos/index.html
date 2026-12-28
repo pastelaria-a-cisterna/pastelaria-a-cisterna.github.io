@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo de Noz com Fios de Ovos · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo de Noz com Fios de Ovos: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Bolo de Noz com Fios de Ovos</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Bolo de noz com creme de ovo, coberto com fios de ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Creme de ovo", "açúcar, água, xarope de glucose, ovo pasteurizado (11%), amido de milho modificado, regulador de acidez (E516, E334), conservante (E202), espessante (E415), sal, corantes (concentrado de rabanete, maçã e groselha-preta, E160a)"],
+        ["Preparado de noz (22,1%)", "farinha de trigo, açúcar, miolo de noz (8%), maltodextrina, soro de leite em pó, glúten de trigo, amido de batata modificado, levedante (E450, E500), gordura de palma encapsulada (contém leite), farelo de trigo, emulsionante (E471, E475), sal, espessante (E412, E415), corante (E150c), aroma natural"],
+        ["Ovo pasteurizado", ""],
+        ["Preparado neutro", "açúcar, farinha de trigo, soro de leite em pó, glúten de trigo, amido de batata modificado, óleo de girassol, levedante (E450, E500), emulsionante (E471, E475), sal, espessante (E466, E415), aroma"],
+        ["Óleo de girassol refinado", ""],
+        ["Água", ""],
+        ["Fios de ovos (7,9%)", "ovo pasteurizado (80%), açúcar, água, conservante (E202), estabilizador (E415), corante (E160b ii), regulador de acidez (E330)"],
+        ["Noz (3,9%)", ""],
+        ["Açúcar", ""],
+        ["Glucose (amido de milho)", ""]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Ovos", ""],
+        ["yes", "Leite", ""],
+        ["yes", "Frutos de casca rija (noz)", ""],
+        ["maybe", "Soja, tremoço, sésamo, amendoim e sulfitos", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"Walnut cake with egg cream, topped with sweet egg threads.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Egg cream", "sugar, water, glucose syrup, pasteurised egg (11%), modified corn starch, acidity regulator (E516, E334), preservative (E202), thickener (E415), salt, colourings (radish, apple and blackcurrant concentrate, E160a)"],
+        ["Walnut preparation (22.1%)", "wheat flour, sugar, walnut kernels (8%), maltodextrin, whey powder (milk), wheat gluten, modified potato starch, raising agent (E450, E500), encapsulated palm fat (contains milk), wheat bran, emulsifier (E471, E475), salt, thickener (E412, E415), colouring (E150c), natural flavouring"],
+        ["Pasteurised egg", ""],
+        ["Neutral preparation", "sugar, wheat flour, whey powder (milk), wheat gluten, modified potato starch, sunflower oil, raising agent (E450, E500), emulsifier (E471, E475), salt, thickener (E466, E415), flavouring"],
+        ["Refined sunflower oil", ""],
+        ["Water", ""],
+        ["Egg threads (7.9%)", "pasteurised egg (80%), sugar, water, preservative (E202), stabiliser (E415), colouring (E160b ii), acidity regulator (E330)"],
+        ["Walnuts (3.9%)", ""],
+        ["Sugar", ""],
+        ["Glucose (corn starch)", ""]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Eggs", ""],
+        ["yes", "Milk", ""],
+        ["yes", "Nuts (walnut)", ""],
+        ["maybe", "Soya, lupin, sesame, peanuts and sulphites", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Pastel de nuez con crema de huevo, cubierto con huevo hilado.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Crema de huevo", "azúcar, agua, jarabe de glucosa, huevo pasteurizado (11%), almidón de maíz modificado, regulador de acidez (E516, E334), conservante (E202), espesante (E415), sal, colorantes (concentrado de rábano, manzana y grosella negra, E160a)"],
+        ["Preparado de nuez (22,1%)", "harina de trigo, azúcar, nuez pelada (8%), maltodextrina, suero de leche en polvo, gluten de trigo, almidón de patata modificado, gasificante (E450, E500), grasa de palma encapsulada (contiene leche), salvado de trigo, emulgente (E471, E475), sal, espesante (E412, E415), colorante (E150c), aroma natural"],
+        ["Huevo pasteurizado", ""],
+        ["Preparado neutro", "azúcar, harina de trigo, suero de leche en polvo, gluten de trigo, almidón de patata modificado, aceite de girasol, gasificante (E450, E500), emulgente (E471, E475), sal, espesante (E466, E415), aroma"],
+        ["Aceite de girasol refinado", ""],
+        ["Agua", ""],
+        ["Huevo hilado (7,9%)", "huevo pasteurizado (80%), azúcar, agua, conservante (E202), estabilizador (E415), colorante (E160b ii), regulador de acidez (E330)"],
+        ["Nuez (3,9%)", ""],
+        ["Azúcar", ""],
+        ["Glucosa (almidón de maíz)", ""]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Huevo", ""],
+        ["yes", "Leche", ""],
+        ["yes", "Frutos de cáscara (nuez)", ""],
+        ["maybe", "Soja, altramuces, sésamo, cacahuete y sulfitos", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Gâteau aux noix et à la crème aux œufs, garni de fils d’œufs sucrés.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Crème aux œufs", "sucre, eau, sirop de glucose, œuf pasteurisé (11 %), amidon de maïs modifié, correcteur d’acidité (E516, E334), conservateur (E202), épaississant (E415), sel, colorants (concentré de radis, pomme et cassis, E160a)"],
+        ["Préparation aux noix (22,1 %)", "farine de blé, sucre, cerneaux de noix (8 %), maltodextrine, lactosérum en poudre (lait), gluten de blé, amidon de pomme de terre modifié, poudre à lever (E450, E500), graisse de palme encapsulée (contient du lait), son de blé, émulsifiant (E471, E475), sel, épaississant (E412, E415), colorant (E150c), arôme naturel"],
+        ["Œuf pasteurisé", ""],
+        ["Préparation neutre", "sucre, farine de blé, lactosérum en poudre (lait), gluten de blé, amidon de pomme de terre modifié, huile de tournesol, poudre à lever (E450, E500), émulsifiant (E471, E475), sel, épaississant (E466, E415), arôme"],
+        ["Huile de tournesol raffinée", ""],
+        ["Eau", ""],
+        ["Fils d’œufs (7,9 %)", "œuf pasteurisé (80 %), sucre, eau, conservateur (E202), stabilisant (E415), colorant (E160b ii), correcteur d’acidité (E330)"],
+        ["Noix (3,9 %)", ""],
+        ["Sucre", ""],
+        ["Glucose (amidon de maïs)", ""]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Œufs", ""],
+        ["yes", "Lait", ""],
+        ["yes", "Fruits à coque (noix)", ""],
+        ["maybe", "Soja, lupin, sésame, arachides et sulfites", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
