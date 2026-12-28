@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo Rançoso · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo Rançoso: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Bolo Rançoso</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Um doce tradicional, húmido e rico, de amêndoa, doce de chila e gemas de ovo.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Açúcar", ""],
+        ["Água", ""],
+        ["Doce de chila", ""],
+        ["Miolo de amêndoa", ""],
+        ["Farinha de trigo fina", ""],
+        ["Gemas de ovo", ""],
+        ["Claras de ovo", ""]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["yes", "Glúten (trigo)", ""]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A rich, moist traditional cake made with almonds, chila squash jam and egg yolks.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Sugar", ""],
+        ["Water", ""],
+        ["Chila squash jam", ""],
+        ["Almonds", ""],
+        ["Fine wheat flour", ""],
+        ["Egg yolks", ""],
+        ["Egg whites", ""]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond)", ""],
+        ["yes", "Gluten (wheat)", ""]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Un dulce tradicional, jugoso e intenso, de almendra, cabello de ángel y yemas de huevo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Azúcar", ""],
+        ["Agua", ""],
+        ["Cabello de ángel", ""],
+        ["Almendra pelada", ""],
+        ["Harina de trigo fina", ""],
+        ["Yemas de huevo", ""],
+        ["Claras de huevo", ""]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["yes", "Gluten (trigo)", ""]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Un gâteau traditionnel, moelleux et généreux, aux amandes, à la confiture de courge chila et aux jaunes d’œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Sucre", ""],
+        ["Eau", ""],
+        ["Confiture de courge chila", ""],
+        ["Amandes", ""],
+        ["Farine de blé fine", ""],
+        ["Jaunes d’œufs", ""],
+        ["Blancs d’œufs", ""]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande)", ""],
+        ["yes", "Gluten (blé)", ""]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

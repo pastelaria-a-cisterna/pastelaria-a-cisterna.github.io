@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queijadas de Queijo · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Queijadas de Queijo: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Queijadas de Queijo</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Pequenos bolos de requeijão, leite e ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Leite UHT meio-gordo", ""],
+        ["Açúcar", ""],
+        ["Requeijão (15%)", "soro de leite de vaca, leite de vaca pasteurizado, amido de milho, estabilizador (cloreto de cálcio), sal"],
+        ["Farinha", "farinha de trigo, levedantes (bicarbonato de sódio, pirofosfato ácido de sódio)"],
+        ["Ovos pasteurizados", "ovo, regulador de acidez (ácido cítrico), conservantes (sorbato de potássio, benzoato de sódio)"],
+        ["Creme vegetal", "gordura de palma, água, sal (2,5%), óleo de girassol, emulsionantes (lecitina de girassol, mono e diglicéridos de ácidos gordos), conservante (sorbato de potássio), regulador de acidez (ácido cítrico), aroma, corante (betacaroteno), vitaminas A e D2"],
+        ["Creme vegetal", "óleo de colza, água, gordura de palma, sal, emulsionantes (mono e diglicéridos de ácidos gordos), aroma, conservante (sorbato de potássio), regulador de acidez (ácido cítrico), corante (betacaroteno), vitaminas A, D e E"]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Leite", ""],
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Ovos", ""],
+        ["maybe", "Frutos de casca rija, sésamo, tremoço, amendoim, soja e sulfitos", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"Little cheese cakes made with requeijão (ricotta-style cheese), milk and eggs.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["UHT semi-skimmed milk", ""],
+        ["Sugar", ""],
+        ["Requeijão, ricotta-style cheese (15%)", "cow’s milk whey, pasteurised cow’s milk, corn starch, stabiliser (calcium chloride), salt"],
+        ["Flour", "wheat flour, raising agents (sodium bicarbonate, sodium acid pyrophosphate)"],
+        ["Pasteurised eggs", "egg, acidity regulator (citric acid), preservatives (potassium sorbate, sodium benzoate)"],
+        ["Vegetable fat spread", "palm fat, water, salt (2.5%), sunflower oil, emulsifiers (sunflower lecithin, mono- and diglycerides of fatty acids), preservative (potassium sorbate), acidity regulator (citric acid), flavouring, colouring (beta-carotene), vitamins A and D2"],
+        ["Vegetable fat spread", "rapeseed oil, water, palm fat, salt, emulsifiers (mono- and diglycerides of fatty acids), flavouring, preservative (potassium sorbate), acidity regulator (citric acid), colouring (beta-carotene), vitamins A, D and E"]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Milk", ""],
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Eggs", ""],
+        ["maybe", "Nuts, sesame, lupin, peanuts, soya and sulphites", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Pastelitos de requesón, leche y huevo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Leche UHT semidesnatada", ""],
+        ["Azúcar", ""],
+        ["Requesón (15%)", "suero de leche de vaca, leche de vaca pasteurizada, almidón de maíz, estabilizador (cloruro de calcio), sal"],
+        ["Harina", "harina de trigo, gasificantes (bicarbonato de sodio, pirofosfato ácido de sodio)"],
+        ["Huevos pasteurizados", "huevo, regulador de acidez (ácido cítrico), conservantes (sorbato de potasio, benzoato de sodio)"],
+        ["Crema vegetal", "grasa de palma, agua, sal (2,5%), aceite de girasol, emulgentes (lecitina de girasol, mono y diglicéridos de ácidos grasos), conservante (sorbato de potasio), regulador de acidez (ácido cítrico), aroma, colorante (betacaroteno), vitaminas A y D2"],
+        ["Crema vegetal", "aceite de colza, agua, grasa de palma, sal, emulgentes (mono y diglicéridos de ácidos grasos), aroma, conservante (sorbato de potasio), regulador de acidez (ácido cítrico), colorante (betacaroteno), vitaminas A, D y E"]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Leche", ""],
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Huevo", ""],
+        ["maybe", "Frutos de cáscara, sésamo, altramuces, cacahuete, soja y sulfitos", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Petits gâteaux au requeijão (fromage type ricotta), au lait et aux œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Lait UHT demi-écrémé", ""],
+        ["Sucre", ""],
+        ["Requeijão, fromage type ricotta (15 %)", "lactosérum de vache, lait de vache pasteurisé, amidon de maïs, stabilisant (chlorure de calcium), sel"],
+        ["Farine", "farine de blé, poudres à lever (bicarbonate de sodium, pyrophosphate acide de sodium)"],
+        ["Œufs pasteurisés", "œuf, correcteur d’acidité (acide citrique), conservateurs (sorbate de potassium, benzoate de sodium)"],
+        ["Matière grasse végétale", "graisse de palme, eau, sel (2,5 %), huile de tournesol, émulsifiants (lécithine de tournesol, mono- et diglycérides d’acides gras), conservateur (sorbate de potassium), correcteur d’acidité (acide citrique), arôme, colorant (bêta-carotène), vitamines A et D2"],
+        ["Matière grasse végétale", "huile de colza, eau, graisse de palme, sel, émulsifiants (mono- et diglycérides d’acides gras), arôme, conservateur (sorbate de potassium), correcteur d’acidité (acide citrique), colorant (bêta-carotène), vitamines A, D et E"]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Lait", ""],
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Œufs", ""],
+        ["maybe", "Fruits à coque, sésame, lupin, arachides, soja et sulfites", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

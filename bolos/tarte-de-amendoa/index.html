@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarte de Amêndoa · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Tarte de Amêndoa: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Tarte de Amêndoa</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Tarte com cobertura crocante de amêndoa em palitos e um toque de mel.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Amêndoa pelada em palitos (38,87%)", ""],
+        ["Preparado para florentinas", "açúcar, xarope de glucose, gordura de palma, mel, leite inteiro em pó, emulsionante (lecitina de soja), aroma"],
+        ["Açúcar", ""],
+        ["Farinha de trigo", ""],
+        ["Óleos e gorduras vegetais", "gordura de palma, óleos de girassol e colza, água, sal, emulsionante (E471), aroma, conservante (E200), acidificante (E330), corante (E160a), antioxidante (E304, E306)"],
+        ["Ovo inteiro pasteurizado", ""],
+        ["Geleia de brilho", "água, açúcar, xarope de glucose, gelificante (E440, E410), regulador de acidez (E330, E332), conservante (E202), agente de endurecimento (E509), aroma natural de citrinos"],
+        ["Leite UHT", ""]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Ovos", ""],
+        ["yes", "Leite", ""],
+        ["yes", "Soja", ""],
+        ["maybe", "Crustáceos, peixe, amendoim, aipo, mostarda, sésamo, sulfitos, tremoço, moluscos e outros frutos de casca rija", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A tart with a crunchy topping of slivered almonds and a touch of honey.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Blanched slivered almonds (38.87%)", ""],
+        ["Florentine mix", "sugar, glucose syrup, palm fat, honey, whole milk powder, emulsifier (soya lecithin), flavouring"],
+        ["Sugar", ""],
+        ["Wheat flour", ""],
+        ["Vegetable oils and fats", "palm fat, sunflower and rapeseed oils, water, salt, emulsifier (E471), flavouring, preservative (E200), acid (E330), colouring (E160a), antioxidant (E304, E306)"],
+        ["Pasteurised whole egg", ""],
+        ["Glazing jelly", "water, sugar, glucose syrup, gelling agent (E440, E410), acidity regulator (E330, E332), preservative (E202), firming agent (E509), natural citrus flavouring"],
+        ["UHT milk", ""]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Nuts (almond)", ""],
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Eggs", ""],
+        ["yes", "Milk", ""],
+        ["yes", "Soya", ""],
+        ["maybe", "Crustaceans, fish, peanuts, celery, mustard, sesame, sulphites, lupin, molluscs and other nuts", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Tarta con cobertura crujiente de almendra en bastones y un toque de miel.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Almendra pelada en bastones (38,87%)", ""],
+        ["Preparado para florentinas", "azúcar, jarabe de glucosa, grasa de palma, miel, leche entera en polvo, emulgente (lecitina de soja), aroma"],
+        ["Azúcar", ""],
+        ["Harina de trigo", ""],
+        ["Aceites y grasas vegetales", "grasa de palma, aceites de girasol y colza, agua, sal, emulgente (E471), aroma, conservante (E200), acidulante (E330), colorante (E160a), antioxidante (E304, E306)"],
+        ["Huevo entero pasteurizado", ""],
+        ["Gelatina de brillo", "agua, azúcar, jarabe de glucosa, gelificante (E440, E410), regulador de acidez (E330, E332), conservante (E202), endurecedor (E509), aroma natural de cítricos"],
+        ["Leche UHT", ""]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Huevo", ""],
+        ["yes", "Leche", ""],
+        ["yes", "Soja", ""],
+        ["maybe", "Crustáceos, pescado, cacahuete, apio, mostaza, sésamo, sulfitos, altramuces, moluscos y otros frutos de cáscara", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Une tarte au croquant d’amandes en bâtonnets, avec une touche de miel.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Amandes émondées en bâtonnets (38,87 %)", ""],
+        ["Préparation pour florentins", "sucre, sirop de glucose, graisse de palme, miel, lait entier en poudre, émulsifiant (lécithine de soja), arôme"],
+        ["Sucre", ""],
+        ["Farine de blé", ""],
+        ["Huiles et graisses végétales", "graisse de palme, huiles de tournesol et de colza, eau, sel, émulsifiant (E471), arôme, conservateur (E200), acidifiant (E330), colorant (E160a), antioxydant (E304, E306)"],
+        ["Œuf entier pasteurisé", ""],
+        ["Gelée de glaçage", "eau, sucre, sirop de glucose, gélifiant (E440, E410), correcteur d’acidité (E330, E332), conservateur (E202), affermissant (E509), arôme naturel d’agrumes"],
+        ["Lait UHT", ""]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Fruits à coque (amande)", ""],
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Œufs", ""],
+        ["yes", "Lait", ""],
+        ["yes", "Soja", ""],
+        ["maybe", "Crustacés, poisson, arachides, céleri, moutarde, sésame, sulfites, lupin, mollusques et autres fruits à coque", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

@@ -74,3 +74,10 @@ ul{list-style:none;margin:0;padding:0}
 .shop.has-logo{display:inline-flex;align-items:center;gap:12px}
 .shop-logo{width:84px;height:84px;object-fit:contain;flex:none}
 @media(max-width:480px){.shop.has-logo{gap:8px}.shop-logo{width:68px;height:68px}}
+
+/* páginas de bolos ainda sem fotografia, e composição de cada ingrediente */
+.top.no-pic{padding-bottom:14px}
+.cakes{align-items:start}
+.ing li{align-items:flex-start}
+.ing .dot{background:#b07a3a;margin-top:7px}
+.ing span.n{display:block;font-size:14px;line-height:1.45;color:var(--soft)}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empada de Galinha · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Empada de Galinha: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Empada de Galinha</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Empada salgada, recheada com galinha e chouriço. Contém carne de porco.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Massa", "farinha de trigo, farinha de trigo com fermento (E450i, E500ii), banha de porco (gordura de suíno, antioxidantes E320, E321), água, ovo líquido (ovo, regulador de acidez E330, conservantes E202, E211), margarina (óleos e gorduras vegetais em proporções variáveis, água, sal, emulsionantes E322, E471, E475, aroma, antioxidantes E304, E306, corante E160a, acidificante E330), sal"],
+        ["Recheio (44%)", "água, carne de galinha (22%), cebola, vinho (contém sulfitos), farinha de trigo, banha de porco, massa de alho (alho, sal, conservante E202, antioxidante E330, espessante E412), salsa, sal, noz-moscada, manjerona, pimenta branca"],
+        ["Chouriço (no recheio)", "suíno (carne, gordura, tecido conjuntivo), água, massa de pimentão (pimentos, sal), sal, massa de alho (alho [contém sulfitos], sal), açúcar, corante (E160c), emulsionante (E450, E451), conservante (E250), antioxidantes (E325, E316), proteína de soja, especiarias, hemoglobina, extrato de pimentão, tripa comestível de colagénio bovino"],
+        ["Creme vegetal (no recheio)", "gordura de palma, água, sal, óleos de colza e girassol, emulsionantes (E322, E471), preparado de favas, conservante (E202), regulador de acidez (E330), aroma natural, corante (E160a), vitaminas (A, D)"],
+        ["Caldo de galinha (no recheio)", "sal, gordura de palma, intensificadores de sabor (E621, E631, E627), amido, gordura de galinha, aromas, cebola, carne de galinha, especiarias, xarope de caramelo, extrato de levedura, maltodextrina, antioxidante (E392)"]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Ovos", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Sulfitos", ""],
+        ["maybe", "Crustáceos, peixe, leite, frutos de casca rija, aipo, mostarda e sésamo", "Pode conter vestígios."]],
+      note:"Pode conter algum osso ou nervo. Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A savoury pastry pie filled with chicken and chouriço sausage. Contains pork.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Pastry", "wheat flour, wheat flour with raising agents (E450i, E500ii), lard (pork fat, antioxidants E320, E321), water, liquid egg (egg, acidity regulator E330, preservatives E202, E211), margarine (vegetable oils and fats in varying proportions, water, salt, emulsifiers E322, E471, E475, flavouring, antioxidants E304, E306, colouring E160a, acid E330), salt"],
+        ["Filling (44%)", "water, chicken meat (22%), onion, wine (contains sulphites), wheat flour, lard, garlic paste (garlic, salt, preservative E202, antioxidant E330, thickener E412), parsley, salt, nutmeg, marjoram, white pepper"],
+        ["Chouriço sausage (in the filling)", "pork (meat, fat, connective tissue), water, red pepper paste (peppers, salt), salt, garlic paste (garlic [contains sulphites], salt), sugar, colouring (E160c), emulsifier (E450, E451), preservative (E250), antioxidants (E325, E316), soya protein, spices, haemoglobin, paprika extract, edible bovine collagen casing"],
+        ["Vegetable fat spread (in the filling)", "palm fat, water, salt, rapeseed and sunflower oils, emulsifiers (E322, E471), broad bean preparation, preservative (E202), acidity regulator (E330), natural flavouring, colouring (E160a), vitamins (A, D)"],
+        ["Chicken stock (in the filling)", "salt, palm fat, flavour enhancers (E621, E631, E627), starch, chicken fat, flavourings, onion, chicken meat, spices, caramel syrup, yeast extract, maltodextrin, antioxidant (E392)"]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Eggs", ""],
+        ["yes", "Soya", ""],
+        ["yes", "Sulphites", ""],
+        ["maybe", "Crustaceans, fish, milk, nuts, celery, mustard and sesame", "May contain traces."]],
+      note:"May contain some bone or gristle. Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Empanadilla salada rellena de gallina y chorizo portugués. Contiene cerdo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Masa", "harina de trigo, harina de trigo con gasificantes (E450i, E500ii), manteca de cerdo (grasa de cerdo, antioxidantes E320, E321), agua, huevo líquido (huevo, regulador de acidez E330, conservantes E202, E211), margarina (aceites y grasas vegetales en proporciones variables, agua, sal, emulgentes E322, E471, E475, aroma, antioxidantes E304, E306, colorante E160a, acidulante E330), sal"],
+        ["Relleno (44%)", "agua, carne de gallina (22%), cebolla, vino (contiene sulfitos), harina de trigo, manteca de cerdo, pasta de ajo (ajo, sal, conservante E202, antioxidante E330, espesante E412), perejil, sal, nuez moscada, mejorana, pimienta blanca"],
+        ["Chorizo portugués (en el relleno)", "cerdo (carne, grasa, tejido conjuntivo), agua, pasta de pimiento (pimientos, sal), sal, pasta de ajo (ajo [contiene sulfitos], sal), azúcar, colorante (E160c), emulgente (E450, E451), conservante (E250), antioxidantes (E325, E316), proteína de soja, especias, hemoglobina, extracto de pimentón, tripa comestible de colágeno bovino"],
+        ["Crema vegetal (en el relleno)", "grasa de palma, agua, sal, aceites de colza y girasol, emulgentes (E322, E471), preparado de habas, conservante (E202), regulador de acidez (E330), aroma natural, colorante (E160a), vitaminas (A, D)"],
+        ["Caldo de gallina (en el relleno)", "sal, grasa de palma, potenciadores del sabor (E621, E631, E627), almidón, grasa de gallina, aromas, cebolla, carne de gallina, especias, jarabe de caramelo, extracto de levadura, maltodextrina, antioxidante (E392)"]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Huevo", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Sulfitos", ""],
+        ["maybe", "Crustáceos, pescado, leche, frutos de cáscara, apio, mostaza y sésamo", "Puede contener trazas."]],
+      note:"Puede contener algún hueso o nervio. ¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Petite tourte salée garnie de poule et de chouriço. Contient du porc.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Pâte", "farine de blé, farine de blé avec poudre à lever (E450i, E500ii), saindoux (graisse de porc, antioxydants E320, E321), eau, œuf liquide (œuf, correcteur d’acidité E330, conservateurs E202, E211), margarine (huiles et graisses végétales en proportions variables, eau, sel, émulsifiants E322, E471, E475, arôme, antioxydants E304, E306, colorant E160a, acidifiant E330), sel"],
+        ["Garniture (44 %)", "eau, viande de poule (22 %), oignon, vin (contient des sulfites), farine de blé, saindoux, pâte d’ail (ail, sel, conservateur E202, antioxydant E330, épaississant E412), persil, sel, noix de muscade, marjolaine, poivre blanc"],
+        ["Chouriço (dans la garniture)", "porc (viande, gras, tissu conjonctif), eau, pâte de poivron (poivrons, sel), sel, pâte d’ail (ail [contient des sulfites], sel), sucre, colorant (E160c), émulsifiant (E450, E451), conservateur (E250), antioxydants (E325, E316), protéine de soja, épices, hémoglobine, extrait de paprika, boyau comestible de collagène bovin"],
+        ["Matière grasse végétale (dans la garniture)", "graisse de palme, eau, sel, huiles de colza et de tournesol, émulsifiants (E322, E471), préparation de fèves, conservateur (E202), correcteur d’acidité (E330), arôme naturel, colorant (E160a), vitamines (A, D)"],
+        ["Bouillon de poule (dans la garniture)", "sel, graisse de palme, exhausteurs de goût (E621, E631, E627), amidon, graisse de poule, arômes, oignon, viande de poule, épices, sirop de caramel, extrait de levure, maltodextrine, antioxydant (E392)"]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Œufs", ""],
+        ["yes", "Soja", ""],
+        ["yes", "Sulfites", ""],
+        ["maybe", "Crustacés, poisson, lait, fruits à coque, céleri, moutarde et sésame", "Peut contenir des traces."]],
+      note:"Peut contenir des morceaux d’os ou de nerf. Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

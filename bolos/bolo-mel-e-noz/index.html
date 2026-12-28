@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo Mel e Noz · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo Mel e Noz: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Bolo Mel e Noz</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Bolo de amêndoa e noz, com recheio de mel e doce de ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Recheio", "mel (8%), doce de ovos (açúcar, gema de ovo [gema de ovo, conservante E202], água)"],
+        ["Massa", "açúcar, clara de ovo (clara de ovo, conservante E202, regulador de acidez E330), amêndoa, noz (7%)"],
+        ["Cobertura", "açúcar, pó anti-humidade (glucose, amido de milho, gordura vegetal [palma, palma totalmente hidrogenada], antiaglomerante [E470a, E341], aroma)"]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa e noz)", ""],
+        ["maybe", "Glúten, amendoim, soja, leite, sésamo e sulfitos", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"Almond and walnut cake filled with honey and sweet egg cream.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Filling", "honey (8%), sweet egg cream (sugar, egg yolk [egg yolk, preservative E202], water)"],
+        ["Cake", "sugar, egg white (egg white, preservative E202, acidity regulator E330), almond, walnut (7%)"],
+        ["Topping", "sugar, moisture-resistant powder (glucose, corn starch, vegetable fat [palm, fully hydrogenated palm], anti-caking agent [E470a, E341], flavouring)"]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond and walnut)", ""],
+        ["maybe", "Gluten, peanuts, soya, milk, sesame and sulphites", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Pastel de almendra y nuez, relleno de miel y dulce de huevo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Relleno", "miel (8%), dulce de huevo (azúcar, yema de huevo [yema de huevo, conservante E202], agua)"],
+        ["Masa", "azúcar, clara de huevo (clara de huevo, conservante E202, regulador de acidez E330), almendra, nuez (7%)"],
+        ["Cobertura", "azúcar, polvo antihumedad (glucosa, almidón de maíz, grasa vegetal [palma, palma totalmente hidrogenada], antiaglomerante [E470a, E341], aroma)"]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra y nuez)", ""],
+        ["maybe", "Gluten, cacahuete, soja, leche, sésamo y sulfitos", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Gâteau aux amandes et aux noix, fourré au miel et à la crème sucrée aux œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Fourrage", "miel (8 %), crème sucrée aux œufs (sucre, jaune d’œuf [jaune d’œuf, conservateur E202], eau)"],
+        ["Pâte", "sucre, blanc d’œuf (blanc d’œuf, conservateur E202, correcteur d’acidité E330), amande, noix (7 %)"],
+        ["Nappage", "sucre, poudre anti-humidité (glucose, amidon de maïs, graisse végétale [palme, palme totalement hydrogénée], antiagglomérant [E470a, E341], arôme)"]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande et noix)", ""],
+        ["maybe", "Gluten, arachides, soja, lait, sésame et sulfites", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

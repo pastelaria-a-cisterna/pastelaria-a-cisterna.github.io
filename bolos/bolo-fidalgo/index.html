@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo Fidalgo · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Bolo Fidalgo: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Bolo Fidalgo</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Um bolo todo de ovo: creme de ovo, fios de ovos e finas capas de ovos.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Creme de ovo", "açúcar, água, xarope de glucose, ovo pasteurizado, amido de milho modificado, regulador de acidez (E516, E334), conservante (E202), espessante (E415), sal, corantes (concentrado de rabanete, maçã e groselha-preta, E160a)"],
+        ["Fios de ovos", "ovo pasteurizado (80%), açúcar, água, conservante (E202), estabilizador (E415), corante (E160b ii), regulador de acidez (E330)"],
+        ["Capas de ovos", "ovo pasteurizado (80%), açúcar, água, xarope de glucose e frutose, conservante (E202), estabilizador (E415), corante (E160b ii), regulador de acidez (E330), desmoldante (óleos vegetais, cera vegetal, lecitina de girassol)"],
+        ["Água", ""],
+        ["Açúcar", ""],
+        ["Glucose (amido de milho)", ""]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Ovos", ""],
+        ["maybe", "Frutos de casca rija, sésamo, amendoim, soja, glúten, leite, tremoço e sulfitos", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"A cake all about eggs: egg cream, sweet egg threads and thin egg layers.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Egg cream", "sugar, water, glucose syrup, pasteurised egg, modified corn starch, acidity regulator (E516, E334), preservative (E202), thickener (E415), salt, colourings (radish, apple and blackcurrant concentrate, E160a)"],
+        ["Egg threads", "pasteurised egg (80%), sugar, water, preservative (E202), stabiliser (E415), colouring (E160b ii), acidity regulator (E330)"],
+        ["Egg layers", "pasteurised egg (80%), sugar, water, glucose and fructose syrup, preservative (E202), stabiliser (E415), colouring (E160b ii), acidity regulator (E330), release agent (vegetable oils, vegetable wax, sunflower lecithin)"],
+        ["Water", ""],
+        ["Sugar", ""],
+        ["Glucose (corn starch)", ""]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Eggs", ""],
+        ["maybe", "Nuts, sesame, peanuts, soya, gluten, milk, lupin and sulphites", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Un pastel todo de huevo: crema de huevo, huevo hilado y finas capas de huevo.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Crema de huevo", "azúcar, agua, jarabe de glucosa, huevo pasteurizado, almidón de maíz modificado, regulador de acidez (E516, E334), conservante (E202), espesante (E415), sal, colorantes (concentrado de rábano, manzana y grosella negra, E160a)"],
+        ["Huevo hilado", "huevo pasteurizado (80%), azúcar, agua, conservante (E202), estabilizador (E415), colorante (E160b ii), regulador de acidez (E330)"],
+        ["Capas de huevo", "huevo pasteurizado (80%), azúcar, agua, jarabe de glucosa y fructosa, conservante (E202), estabilizador (E415), colorante (E160b ii), regulador de acidez (E330), desmoldeante (aceites vegetales, cera vegetal, lecitina de girasol)"],
+        ["Agua", ""],
+        ["Azúcar", ""],
+        ["Glucosa (almidón de maíz)", ""]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Huevo", ""],
+        ["maybe", "Frutos de cáscara, sésamo, cacahuete, soja, gluten, leche, altramuces y sulfitos", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Un gâteau tout en œufs : crème aux œufs, fils d’œufs sucrés et fines couches d’œufs.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Crème aux œufs", "sucre, eau, sirop de glucose, œuf pasteurisé, amidon de maïs modifié, correcteur d’acidité (E516, E334), conservateur (E202), épaississant (E415), sel, colorants (concentré de radis, pomme et cassis, E160a)"],
+        ["Fils d’œufs", "œuf pasteurisé (80 %), sucre, eau, conservateur (E202), stabilisant (E415), colorant (E160b ii), correcteur d’acidité (E330)"],
+        ["Couches d’œufs", "œuf pasteurisé (80 %), sucre, eau, sirop de glucose et fructose, conservateur (E202), stabilisant (E415), colorant (E160b ii), correcteur d’acidité (E330), agent de démoulage (huiles végétales, cire végétale, lécithine de tournesol)"],
+        ["Eau", ""],
+        ["Sucre", ""],
+        ["Glucose (amidon de maïs)", ""]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Œufs", ""],
+        ["maybe", "Fruits à coque, sésame, arachides, soja, gluten, lait, lupin et sulfites", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>

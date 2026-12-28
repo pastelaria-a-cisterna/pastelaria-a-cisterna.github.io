@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Queijinho do Céu · Pastelaria “A Cisterna”</title>
+<meta name="description" content="Mini Queijinho do Céu: ingredientes e alergénios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="top no-pic">
+  <div class="bar">
+    <a class="shop has-logo" href="../../" data-keep-lang><img class="shop-logo" src="../../assets/logo-branco.png" alt="" width="600" height="600"><span>Pastelaria “A Cisterna”</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="pt" lang="pt">PT</button>
+      <button type="button" data-l="en" lang="en">EN</button>
+      <button type="button" data-l="es" lang="es">ES</button>
+      <button type="button" data-l="fr" lang="fr">FR</button>
+    </div>
+  </div>
+</header>
+
+<main class="cake">
+  <h1>Mini Queijinho do Céu</h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="cols">
+    <section>
+      <h2 data-t="hIng"></h2>
+      <ul class="ing" id="ing"></ul>
+    </section>
+    <section>
+      <h2 data-t="hAl"></h2>
+      <ul class="al" id="al"></ul>
+    </section>
+  </div>
+  <p class="note" data-t="note"></p>
+  <p><a class="back" href="../../" data-keep-lang data-t="back"></a></p>
+</main>
+<footer>Pastelaria “A Cisterna”</footer>
+
+<script>
+/* ===== DADOS DO BOLO (para um bolo novo, copie esta pasta e mude só isto) ===== */
+window.T={
+  pt:{lead:"Doce conventual de amêndoa e gema de ovo, em tamanho individual. Apesar do nome, não leva queijo.",
+      hIng:"Ingredientes",hAl:"Alergénios",back:"← Ver todos os nossos bolos",
+      ing:[
+        ["Açúcar", ""],
+        ["Água", ""],
+        ["Farinha de trigo", ""],
+        ["Gema de ovo pasteurizada", ""],
+        ["Farinha de amêndoa sem pele", ""],
+        ["Ovo líquido pasteurizado (5,95%)", ""],
+        ["Açúcar em pó", "açúcar, gordura de palma parcial e totalmente hidrogenada, antiaglomerante (E551)"],
+        ["Margarina", "gordura de palma, óleo de girassol, água, sal, emulsionante (E471, E322 [girassol]), aromas, regulador de acidez (E330), conservante (E202), antioxidante (E304i, E306), corante (E160a i)"],
+        ["Aroma de baunilha", "substâncias aromatizantes, dextrose de trigo, carbonato de magnésio"],
+        ["Aroma de amêndoa amarga", "triacetina (E1518), substâncias aromatizantes"]],
+      yes:"Contém",maybe:"Pode conter",
+      al:[
+        ["yes", "Glúten (trigo)", ""],
+        ["yes", "Ovos", ""],
+        ["yes", "Frutos de casca rija (amêndoa)", ""],
+        ["maybe", "Sésamo, amendoim, tremoço, soja, sulfitos e leite", "Pode conter vestígios."]],
+      note:"Tem alguma alergia ou intolerância? Fale connosco antes de provar."},
+  en:{lead:"An individual convent-style sweet of almond and egg yolk. Despite the name (“little cheese from heaven”), it has no cheese.",
+      hIng:"Ingredients",hAl:"Allergens",back:"← See all our cakes",
+      ing:[
+        ["Sugar", ""],
+        ["Water", ""],
+        ["Wheat flour", ""],
+        ["Pasteurised egg yolk", ""],
+        ["Blanched almond flour", ""],
+        ["Pasteurised liquid egg (5.95%)", ""],
+        ["Icing sugar", "sugar, partially and fully hydrogenated palm fat, anti-caking agent (E551)"],
+        ["Margarine", "palm fat, sunflower oil, water, salt, emulsifier (E471, E322 [sunflower]), flavourings, acidity regulator (E330), preservative (E202), antioxidant (E304i, E306), colouring (E160a i)"],
+        ["Vanilla flavouring", "flavouring substances, wheat dextrose, magnesium carbonate"],
+        ["Bitter almond flavouring", "triacetin (E1518), flavouring substances"]],
+      yes:"Contains",maybe:"May contain",
+      al:[
+        ["yes", "Gluten (wheat)", ""],
+        ["yes", "Eggs", ""],
+        ["yes", "Nuts (almond)", ""],
+        ["maybe", "Sesame, peanuts, lupin, soya, sulphites and milk", "May contain traces."]],
+      note:"Do you have an allergy or intolerance? Please ask our staff before tasting."},
+  es:{lead:"Dulce conventual de almendra y yema de huevo, en tamaño individual. A pesar del nombre («quesito del cielo»), no lleva queso.",
+      hIng:"Ingredientes",hAl:"Alérgenos",back:"← Ver todos nuestros pasteles",
+      ing:[
+        ["Azúcar", ""],
+        ["Agua", ""],
+        ["Harina de trigo", ""],
+        ["Yema de huevo pasteurizada", ""],
+        ["Harina de almendra sin piel", ""],
+        ["Huevo líquido pasteurizado (5,95%)", ""],
+        ["Azúcar glas", "azúcar, grasa de palma parcial y totalmente hidrogenada, antiaglomerante (E551)"],
+        ["Margarina", "grasa de palma, aceite de girasol, agua, sal, emulgente (E471, E322 [girasol]), aromas, regulador de acidez (E330), conservante (E202), antioxidante (E304i, E306), colorante (E160a i)"],
+        ["Aroma de vainilla", "sustancias aromatizantes, dextrosa de trigo, carbonato de magnesio"],
+        ["Aroma de almendra amarga", "triacetina (E1518), sustancias aromatizantes"]],
+      yes:"Contiene",maybe:"Puede contener",
+      al:[
+        ["yes", "Gluten (trigo)", ""],
+        ["yes", "Huevo", ""],
+        ["yes", "Frutos de cáscara (almendra)", ""],
+        ["maybe", "Sésamo, cacahuete, altramuces, soja, sulfitos y leche", "Puede contener trazas."]],
+      note:"¿Tiene alguna alergia o intolerancia? Consúltenos antes de probarlo."},
+  fr:{lead:"Une douceur de couvent à l’amande et au jaune d’œuf, en format individuel. Malgré son nom (« petit fromage du ciel »), elle ne contient pas de fromage.",
+      hIng:"Ingrédients",hAl:"Allergènes",back:"← Voir tous nos gâteaux",
+      ing:[
+        ["Sucre", ""],
+        ["Eau", ""],
+        ["Farine de blé", ""],
+        ["Jaune d’œuf pasteurisé", ""],
+        ["Farine d’amande émondée", ""],
+        ["Œuf liquide pasteurisé (5,95 %)", ""],
+        ["Sucre glace", "sucre, graisse de palme partiellement et totalement hydrogénée, antiagglomérant (E551)"],
+        ["Margarine", "graisse de palme, huile de tournesol, eau, sel, émulsifiant (E471, E322 [tournesol]), arômes, correcteur d’acidité (E330), conservateur (E202), antioxydant (E304i, E306), colorant (E160a i)"],
+        ["Arôme de vanille", "substances aromatisantes, dextrose de blé, carbonate de magnésium"],
+        ["Arôme d’amande amère", "triacétine (E1518), substances aromatisantes"]],
+      yes:"Contient",maybe:"Peut contenir",
+      al:[
+        ["yes", "Gluten (blé)", ""],
+        ["yes", "Œufs", ""],
+        ["yes", "Fruits à coque (amande)", ""],
+        ["maybe", "Sésame, arachides, lupin, soja, sulfites et lait", "Peut contenir des traces."]],
+      note:"Vous avez une allergie ou une intolérance ? Demandez-nous avant de goûter."}
+};
+/* ===== fim dos dados ===== */
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+window.onLang=function(l,t){
+  document.getElementById("ing").innerHTML=t.ing.map(function(x){return '<li><span class="dot"></span><div>'+esc(x[0])+(x[1]?'<span class="n">'+esc(x[1])+'</span>':'')+'</div></li>'}).join("");
+  document.getElementById("al").innerHTML=t.al.map(function(a){return '<li class="'+(a[0]==="maybe"?"maybe":"")+'"><span class="tag">'+esc(a[0]==="yes"?t.yes:t.maybe)+'</span><div><b>'+esc(a[1])+'</b>'+(a[2]?'<span class="n">'+esc(a[2])+'</span>':'')+'</div></li>'}).join("");
+};
+</script>
+<script src="../../assets/lang.js"></script>
+</body>
+</html>
